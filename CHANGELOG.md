@@ -1,5 +1,12 @@
 
 
+## [0.69.34](https://github.com/adobecom/caas/compare/0.69.33...0.69.34) (2026-12-02)
+
+
+### Dependencies
+
+* **deps-dev:** bump @babel/core from 7.29.13 to 7.29.16 ([#721](https://github.com/adobecom/caas/issues/721)) ([df455a1](https://github.com/adobecom/caas/commit/df455a1f444a6da24e4a559b24004dc04df894aa))
+
 ## [0.69.33](https://github.com/adobecom/caas/compare/0.69.32...0.69.33) (2026-12-02)
 
 
