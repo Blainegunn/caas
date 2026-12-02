@@ -1,5 +1,12 @@
 
 
+## [0.69.33](https://github.com/adobecom/caas/compare/0.69.32...0.69.33) (2026-12-02)
+
+
+### Dependencies
+
+* **deps-dev:** bump terser from 5.30.4 to 5.51.4 ([#723](https://github.com/adobecom/caas/issues/723)) ([85e315a](https://github.com/adobecom/caas/commit/85e315aa6c56b6161f59442e0559e83b0949a525))
+
 ## [0.69.32](https://github.com/adobecom/caas/compare/0.69.31...0.69.32) (2026-11-30)
 
 
